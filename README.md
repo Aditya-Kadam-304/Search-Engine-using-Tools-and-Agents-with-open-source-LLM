@@ -4,6 +4,10 @@
  
 **An AI agent that decides for itself where to look: the web, research papers, or Wikipedia — and shows you which sources it used.**
  
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://search-engine-using-tools-and-agents-with-open-source-llm.streamlit.app/)
+ 
+**🚀 [Try the live demo](https://search-engine-using-tools-and-agents-with-open-source-llm.streamlit.app/)**
+ 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![LangChain](https://img.shields.io/badge/LangChain-1.x-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)](https://www.langchain.com/)
 [![Groq](https://img.shields.io/badge/Groq-GPT--OSS--20B-F55036?style=for-the-badge&logoColor=white)](https://groq.com/)
@@ -26,10 +30,6 @@ This project is a **tool-calling AI agent** built with LangChain and Streamlit. 
 - 📖 **wikipedia** — general knowledge and definitions
  
 Below each answer, a **"Tools used"** panel shows exactly which sources the agent consulted and what they returned, so answers are grounded in real sources rather than the model's memory alone.
- 
-<!-- Add a screenshot or GIF of the app here, e.g.: -->
-<!-- ![App Demo](assets/demo.gif) -->
- 
 ---
  
 ## ✨ Features
@@ -152,6 +152,8 @@ The app opens at **http://localhost:8501**. Enter your Groq API key in the sideb
  
 ## 💡 Example Questions
  
+Try these in the **[live app](https://search-engine-using-tools-and-agents-with-open-source-llm.streamlit.app/)** or locally:
+ 
 | Question | Tool the agent typically uses |
 |---|---|
 | *What are the latest developments in AI agents?* | 🌐 search |
@@ -179,6 +181,8 @@ The app opens at **http://localhost:8501**. Enter your Groq API key in the sideb
 - The "Tools used" panel is shown for the latest answer only.
 - DuckDuckGo may rate-limit frequent searches; the agent then falls back to arXiv or Wikipedia.
 - Groq's free tier has rate limits on tokens per minute.
+- The live demo is hosted on Streamlit Community Cloud and may take a few seconds to wake up if it hasn't been used recently.
+- The live demo requires your own **[Groq API key](https://console.groq.com/keys)** (free to create).
  
 ---
  
@@ -187,7 +191,7 @@ The app opens at **http://localhost:8501**. Enter your Groq API key in the sideb
 - [ ] Show the agent's steps live while it works (streaming)
 - [ ] Add source links to each answer
 - [ ] Persist chat history between sessions
-- [ ] Deploy to Streamlit Community Cloud
+- [x] Deploy to Streamlit Community Cloud
  
 ---
  
