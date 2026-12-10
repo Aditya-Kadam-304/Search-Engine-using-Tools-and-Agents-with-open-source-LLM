@@ -1,0 +1,27 @@
+[project]
+name = "end-to-end-search-engine-project-on-gen-ai-using-toold-and-agents-with-open-source-llm"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Aditya_kadam-304", email = "kadam.aaditya.16@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "arxiv>=4.0.3",
+    "ddgs>=9.16.1",
+    "duckduckgo-search>=8.1.1",
+    "langchain>=1.4.10",
+    "langchain-classic>=1.0.8",
+    "langchain-community>=0.4.2",
+    "langchain-groq>=1.1.3",
+    "streamlit>=1.65.0",
+    "wikipedia>=1.4.0",
+]
+
+[project.scripts]
+end-to-end-search-engine-project-on-gen-ai-using-toold-and-agents-with-open-source-llm = "end_to_end_search_engine_project_on_gen_ai_using_toold_and_agents_with_open_source_llm:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
